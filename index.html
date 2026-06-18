@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edward Felipe Rodriguez Reina | UI/UX Designer & Front-End Developer</title>
+    <meta name="description" content="Portafolio profesional de Alex Rivera - Diseñador UI/UX y Desarrollador Front-End especializado en crear experiencias digitales excepcionales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/animations.css">
+    <link rel="stylesheet" href="Styles/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">EFRR</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Sobre mí</a></li>
+                <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                <li><a href="#uiux" class="nav-link">UI/UX</a></li>
+                <li><a href="#frontend" class="nav-link">Front-End</a></li>
+                <li><a href="#experience" class="nav-link">Experiencia</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="Doc/HV.pdf" class="btn btn-outline btn-sm" download>
+                    <i class="fas fa-download"></i> CV
+                </a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge scroll-reveal">
+                <span class="badge-dot"></span>
+                <span>Disponible para proyectos</span>
+            </div>
+            <h1 class="hero-title scroll-reveal">
+                <span class="title-line">Diseñador <span class="text-gradient">UI/UX</span></span>
+                <span class="title-line">& Desarrollador</span>
+                <span class="title-line">Front-End</span>
+            </h1>
+            <p class="hero-subtitle scroll-reveal">
+                Transformo ideas en experiencias digitales excepcionales. Especializado en diseño de interfaces modernas 
+                y desarrollo web de alto rendimiento con atención meticulosa a cada detalle.
+            </p>
+            <div class="hero-cta scroll-reveal">
+                <a href="#uiux" class="btn btn-primary btn-lg">
+                    <span>Ver Proyectos</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-glass btn-lg">
+                    <span>Contactar</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="hero-stats scroll-reveal">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label">Años de experiencia</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span>
+                    <span class="stat-label">Proyectos completados</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Sobre mí</span>
+                <h2 class="section-title">Conoce mi <span class="text-gradient">historia</span></h2>
+                <p class="section-subtitle">Apasionado por crear experiencias digitales que conectan con las personas</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image scroll-reveal">
+                    <div class="image-frame">
+                        <div class="image-glass">
+                            <img
+                                src="IMG/profile/foto profesional.png"
+                                alt="Edward Felipe Rodriguez Reina"
+                                class="profile-image">
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">2+</span>
+                        <span class="exp-text">Años de<br>experiencia</span>
+                    </div>
+                </div>
+                <div class="about-content scroll-reveal">
+                    <h3 class="about-title">E. Felipe R. Reina</h3>
+                    <p class="about-role">UI/UX Designer & Front-End Developer</p>
+                    <div class="about-text">
+                        <p>
+                            Soy un diseñador y desarrollador apasionado por crear experiencias digitales 
+                            que no solo se ven bien, sino que funcionan de manera excepcional. Con más de 
+                            5 años de experiencia en la industria, he trabajado con startups y empresas 
+                            establecidas para llevar sus visiones digitales a la realidad.
+                        </p>
+                        <p>
+                            Mi enfoque combina principios sólidos de diseño con código limpio y eficiente. 
+                            Creo en la importancia de la accesibilidad, el rendimiento y la usabilidad en 
+                            cada proyecto que emprendo. Cada línea de código y cada píxel están pensados 
+                            para ofrecer la mejor experiencia posible al usuario final.
+                        </p>
+                        <p>
+                            Cuando no estoy diseñando o programando, me encuentra explorando nuevas 
+                            tendencias de diseño, contribuyendo a proyectos open source o compartiendo 
+                            conocimientos con la comunidad de desarrolladores.
+                        </p>
+                    </div>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bogotá, Colombia</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>alex.rivera@email.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Ingeniería de Software</span>
+                        </div>
+                    </div>
+                    <div class="about-social">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Dribbble">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Behance">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Habilidades</span>
+                <h2 class="section-title">Mi stack <span class="text-gradient">tecnológico</span></h2>
+                <p class="section-subtitle">Herramientas y tecnologías que domino para crear productos digitales de calidad</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-figma"></i>
+                    </div>
+                    <h3 class="skill-name">Figma</h3>
+                    <p class="skill-desc">Diseño de interfaces, prototipos interactivos y sistemas de diseño</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="95"></div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="skill-name">HTML5</h3>
+                    <p class="skill-desc">Estructura semántica, accesibilidad y SEO optimizado</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="98"></div>
+                        <span class="skill-percent">98%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3 class="skill-name">CSS3</h3>
+                    <p class="skill-desc">Animaciones avanzadas, Grid, Flexbox y diseño responsive</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="96"></div>
+                        <span class="skill-percent">96%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-desc">ES6+, DOM manipulation, APIs y lógica de aplicaciones</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="92"></div>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3 class="skill-name">React</h3>
+                    <p class="skill-desc">Componentes, Hooks, State Management y SPA</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="88"></div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-sass"></i>
+                    </div>
+                    <h3 class="skill-name">Sass/SCSS</h3>
+                    <p class="skill-desc">Preprocesadores, mixins, variables y arquitectura CSS</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="90"></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3 class="skill-name">Git</h3>
+                    <p class="skill-desc">Control de versiones, branching, merging y CI/CD</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="85"></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="skill-name">Responsive</h3>
+                    <p class="skill-desc">Mobile-first, media queries y experiencias multi-dispositivo</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="97"></div>
+                        <span class="skill-percent">97%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UI/UX Section -->
+    <section class="uiux section" id="uiux">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">UI/UX Design</span>
+                <h2 class="section-title">Proyectos de <span class="text-gradient">Diseño</span></h2>
+                <p class="section-subtitle">Interfaces intuitivas y experiencias memorables para productos digitales</p>
+            </div>
+            <div class="uiux-filters scroll-reveal">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+            </div>
+            <div class="uiux-grid" id="uiuxGrid">
+                <!-- Projects loaded dynamically from projects.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Front-End Section -->
+    <section class="frontend section" id="frontend">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Front-End Development</span>
+                <h2 class="section-title">Proyectos de <span class="text-gradient">Desarrollo</span></h2>
+                <p class="section-subtitle">Aplicaciones web modernas con código limpio y rendimiento óptimo</p>
+            </div>
+            <div class="frontend-grid" id="frontendGrid">
+                <!-- Projects loaded dynamically from projects.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Experiencia</span>
+                <h2 class="section-title">Mi trayectoria <span class="text-gradient">profesional</span></h2>
+                <p class="section-subtitle">Un recorrido por mi carrera y los proyectos que han definido mi expertise</p>
+            </div>
+            <div class="experience-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Senior UI/UX Designer & Front-End Developer</h3>
+                            <span class="timeline-company">TechVision Studios</span>
+                            <span class="timeline-date">2022 - Presente</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Lidero el diseño y desarrollo de productos digitales para clientes internacionales. 
+                            Implemento sistemas de diseño escalables y desarrollo componentes reutilizables. 
+                            Colaboro estrechamente con equipos de producto y desarrollo backend.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Design Systems</span>
+                            <span class="tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">UI/UX Designer</h3>
+                            <span class="timeline-company">Creative Digital Agency</span>
+                            <span class="timeline-date">2020 - 2022</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Diseñé interfaces para más de 30 proyectos digitales incluyendo apps móviles, 
+                            plataformas web y dashboards administrativos. Realicé investigación de usuarios, 
+                            wireframing, prototipado y pruebas de usabilidad.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Adobe XD</span>
+                            <span class="tag">Sketch</span>
+                            <span class="tag">User Research</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Front-End Developer</h3>
+                            <span class="timeline-company">WebSolutions Inc.</span>
+                            <span class="timeline-date">2019 - 2020</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Desarrollé sitios web responsivos y aplicaciones interactivas para diversos clientes. 
+                            Optimicé el rendimiento de aplicaciones existentes y implementé mejores prácticas 
+                            de SEO y accesibilidad.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">WordPress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Junior Web Designer</h3>
+                            <span class="timeline-company">StartUp Lab</span>
+                            <span class="timeline-date">2018 - 2019</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Inicié mi carrera diseñando y desarrollando landing pages y sitios corporativos. 
+                            Aprendí fundamentos sólidos de diseño web, tipografía, color y composición visual. 
+                            Colaboré en proyectos de branding digital.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Photoshop</span>
+                            <span class="tag">Illustrator</span>
+                            <span class="tag">jQuery</span>
+                            <span class="tag">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">Trabajemos <span class="text-gradient">juntos</span></h2>
+                <p class="section-subtitle">¿Tienes un proyecto en mente? Hablemos y hagámoslo realidad</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info scroll-reveal">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:alex.rivera@email.com">alex.rivera@email.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <a href="tel:+573001234567">+57 300 123 4567</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <span>Bogotá, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Sígueme</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Dribbble">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Behance">
+                                <i class="fab fa-behance"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper scroll-reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Nombre completo</label>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Correo electrónico</label>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder=" " required>
+                            <label for="subject">Asunto</label>
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Mensaje</label>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <span>Enviar mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-bracket">&lt;</span>
+                            <span class="logo-text">AR</span>
+                            <span class="logo-bracket">/&gt;</span>
+                        </a>
+                        <p class="footer-desc">
+                            Diseñador UI/UX y Desarrollador Front-End apasionado por crear 
+                            experiencias digitales excepcionales que conectan con las personas.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Dribbble">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Behance">
+                                <i class="fab fa-behance"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#hero">Inicio</a></li>
+                            <li><a href="#about">Sobre mí</a></li>
+                            <li><a href="#skills">Habilidades</a></li>
+                            <li><a href="#uiux">UI/UX</a></li>
+                            <li><a href="#frontend">Front-End</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Servicios</h4>
+                        <ul>
+                            <li><a href="#">Diseño UI/UX</a></li>
+                            <li><a href="#">Desarrollo Web</a></li>
+                            <li><a href="#">Prototipado</a></li>
+                            <li><a href="#">Consultoría</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="Doc/HV.pdf" download>Descargar CV</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Case Studies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">
+                        &copy; 2024 Alex Rivera. Todos los derechos reservados.
+                    </p>
+                    <p class="footer-credit">
+                        Diseñado y desarrollado con <i class="fas fa-heart"></i> por Alex Rivera
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UI/UX Project Modal -->
+    <div class="modal" id="uiuxModal">
+        <div class="modal-overlay" id="uiuxModalOverlay"></div>
+        <div class="modal-content modal-uiux">
+            <button class="modal-close" id="uiuxModalClose" aria-label="Cerrar modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="uiuxModalBody">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Front-End VS Code Viewer -->
+    <div class="modal" id="frontendModal">
+        <div class="modal-overlay" id="frontendModalOverlay"></div>
+        <div class="modal-content modal-frontend">
+            <button class="modal-close" id="frontendModalClose" aria-label="Cerrar modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="vscode-viewer" id="vscodeViewer">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-message" id="toastMessage">Mensaje enviado correctamente</div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/projects.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/viewer.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
