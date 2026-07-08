@@ -16,7 +16,7 @@ const uiuxProjects = [
 
     category: "web",
 
-    image: "IMG/uiux/finbank.png",
+    image: "Img/uiux/finbank.png",
 
     pdf: "Doc/uiux-projects/finbank.pdf",
 
@@ -38,7 +38,7 @@ const uiuxProjects = [
 
     category: "web",
 
-    image: "IMG/uiux/supco.png",
+    image: "Img/uiux/supco.png",
 
     pdf: "Doc/uiux-projects/supco.pdf",
 
@@ -60,7 +60,7 @@ const uiuxProjects = [
 
     category: "web",
 
-    image: "IMG/uiux/nuevaeps.png",
+    image: "Img/uiux/nuevaeps.png",
 
     pdf: "Doc/uiux-projects/nuevaeps.pdf",
 
