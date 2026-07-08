@@ -67,7 +67,8 @@ const uiuxProjects = [
     tools: [
         "Figma",
         "UI Design",
-        "Responsive"
+        "Responsive",
+        "Prototype"
     ],
 
     description:
@@ -81,7 +82,7 @@ const uiuxProjects = [
 
 //     category: "mobile",
 
-//     image: "IMG/uiux/fitness-app.jpg",
+//     image: "Img/uiux/fitness-app.jpg",
 
 //     pdf: "Doc/uiux-projects/fitness-app.pdf",
 
@@ -108,7 +109,7 @@ const frontendProjects = [
 
     name: "Personal Portfolio",
 
-    image: "IMG/frontend/portfolio.jpg",
+    image: "Img/frontend/portfolio.jpg",
 
     github: "https://github.com",
 
@@ -149,7 +150,7 @@ js: `console.log("Portfolio loaded");`
 
     name: "Weather App",
 
-    image: "IMG/frontend/weather-app.jpg",
+    image: "Img/frontend/weather-app.jpg",
 
     github: "https://github.com",
 
@@ -184,7 +185,7 @@ js: `fetch("api")
 
     name: "Task Manager",
 
-    image: "IMG/frontend/task-manager.jpg",
+    image: "Img/frontend/task-manager.jpg",
 
     github: "https://github.com",
 
@@ -217,7 +218,7 @@ js: `const tasks=[];`
 
     name: "Landing Page SaaS",
 
-    image: "IMG/frontend/saas.jpg",
+    image: "Img/frontend/saas.jpg",
 
     github: "https://github.com",
 

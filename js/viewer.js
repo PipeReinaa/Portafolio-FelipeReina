@@ -33,11 +33,11 @@ function openUIUXModal(projectId) {
 
         <div class="modal-image">
 
-            <img
+            <Img
                 src="${project.image}"
                 alt="${project.name}"
                 loading="lazy"
-                onerror="this.src='IMG/backgrounds/placeholder.jpg'">
+                onerror="this.src='Img/backgrounds/placeholder.jpg'">
 
         </div>
 
