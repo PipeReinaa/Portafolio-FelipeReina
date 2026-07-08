@@ -202,9 +202,7 @@
     .research-grid{
         flex-direction: column;
     }
-        .research-cards{
-        flex-direction: column;
-    }
+
 }
 
 /* Mobile (576px - 767px) */
